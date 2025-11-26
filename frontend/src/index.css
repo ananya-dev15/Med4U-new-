@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* optional global styling */
+body {
+  @apply bg-[#f9f9f9] font-sans;
+}
